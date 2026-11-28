@@ -1,0 +1,183 @@
+# Japanese translations for nautilus-code package.
+# Copyright (C) 2026 THE nautilus-code'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nautilus-code package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nautilus-code 3.alpha\n"
+"Report-Msgid-Bugs-To: realmazharhussain@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 10:26+0900\n"
+"PO-Revision-Date: 2026-11-28 10:26+0900\n"
+"Last-Translator: nnakase\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: NautilusCode/types.py:23
+msgid "Unknown"
+msgstr "不明"
+
+#: NautilusCode/types.py:34
+msgid "Native"
+msgstr "ネイティブ"
+
+#: NautilusCode/types.py:64
+msgid "Flatpak"
+msgstr ""
+
+#: NautilusCode/types.py:175
+#, python-format
+msgid "Open in %s"
+msgstr "%s で開く"
+
+#: NautilusCode/program_list.py:7
+msgid "Code-OSS"
+msgstr ""
+
+#: NautilusCode/program_list.py:12
+msgid "VSCode"
+msgstr ""
+
+#: NautilusCode/program_list.py:22
+msgid "VSCode (Insiders)"
+msgstr ""
+
+#: NautilusCode/program_list.py:27
+msgid "VSCodium"
+msgstr ""
+
+#: NautilusCode/program_list.py:32
+msgid "VSCodium (Insiders)"
+msgstr ""
+
+#: NautilusCode/program_list.py:37
+msgid "Builder"
+msgstr ""
+
+#: NautilusCode/program_list.py:42
+msgid "Sublime"
+msgstr ""
+
+#: NautilusCode/program_list.py:46
+msgid "Android Studio"
+msgstr ""
+
+#: NautilusCode/program_list.py:50
+msgid "Aqua"
+msgstr ""
+
+#: NautilusCode/program_list.py:53
+msgid "CLion"
+msgstr ""
+
+#: NautilusCode/program_list.py:57
+msgid "CLion (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:60
+msgid "Cursor"
+msgstr ""
+
+#: NautilusCode/program_list.py:63
+msgid "DataGrip"
+msgstr ""
+
+#: NautilusCode/program_list.py:67
+msgid "DataGrip (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:70
+msgid "DataSpell"
+msgstr ""
+
+#: NautilusCode/program_list.py:73
+msgid "DataSpell (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:76
+msgid "Fleet"
+msgstr ""
+
+#: NautilusCode/program_list.py:79
+msgid "GoLand"
+msgstr ""
+
+#: NautilusCode/program_list.py:83
+msgid "GoLand (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:89
+msgid "IntelliJ IDEA"
+msgstr ""
+
+#: NautilusCode/program_list.py:92
+msgid "IntelliJ IDEA (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:95
+msgid "IntelliJ IDEA Community"
+msgstr ""
+
+#: NautilusCode/program_list.py:98
+msgid "IntelliJ IDEA Ultimate"
+msgstr ""
+
+#: NautilusCode/program_list.py:101
+msgid "MPS"
+msgstr ""
+
+#: NautilusCode/program_list.py:104
+msgid "PhpStorm"
+msgstr ""
+
+#: NautilusCode/program_list.py:108
+msgid "PhpStorm (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:114
+msgid "PyCharm"
+msgstr ""
+
+#: NautilusCode/program_list.py:117
+msgid "PyCharm (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:120
+msgid "PyCharm Professional"
+msgstr ""
+
+#: NautilusCode/program_list.py:123
+msgid "PyCharm Community"
+msgstr ""
+
+#: NautilusCode/program_list.py:126
+msgid "Rider"
+msgstr ""
+
+#: NautilusCode/program_list.py:130
+msgid "RubyMine"
+msgstr ""
+
+#: NautilusCode/program_list.py:134
+msgid "RubyMine (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:137
+msgid "WebStorm"
+msgstr ""
+
+#: NautilusCode/program_list.py:141
+msgid "WebStorm (EAP)"
+msgstr ""
+
+#: NautilusCode/program_list.py:144
+msgid "Zed"
+msgstr ""
+
+#: NautilusCode/program_list.py:148
+msgid "Zed (Preview)"
+msgstr ""

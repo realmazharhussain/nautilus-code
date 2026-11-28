@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nautilus-code 3.alpha\n"
 "Report-Msgid-Bugs-To: realmazharhussain@gmail.com\n"
-"POT-Creation-Date: 2025-10-02 19:22+0500\n"
+"POT-Creation-Date: 2026-11-28 10:26+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -176,4 +176,8 @@ msgstr ""
 
 #: NautilusCode/program_list.py:144
 msgid "Zed"
+msgstr ""
+
+#: NautilusCode/program_list.py:148
+msgid "Zed (Preview)"
 msgstr ""
