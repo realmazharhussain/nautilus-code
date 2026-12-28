@@ -98,6 +98,9 @@ progs += Program('idea-community', _('IntelliJ IDEA Community'),
 progs += Program('idea-professional', _('IntelliJ IDEA Ultimate'),
                  Flatpak('com.jetbrains.IntelliJ-IDEA-Ultimate'))
 
+progs += Program('open-idea', _('OpenIDEA'),
+                 Native('openidea'))
+
 progs += Program('mps', _('MPS'),
                  Native('mps'))
 

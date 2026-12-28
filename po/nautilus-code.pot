@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nautilus-code 3.alpha\n"
 "Report-Msgid-Bugs-To: realmazharhussain@gmail.com\n"
-"POT-Creation-Date: 2026-11-28 10:26+0900\n"
+"POT-Creation-Date: 2026-12-28 17:38+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -127,57 +127,61 @@ msgid "IntelliJ IDEA Ultimate"
 msgstr ""
 
 #: NautilusCode/program_list.py:101
-msgid "MPS"
+msgid "OpenIDEA"
 msgstr ""
 
 #: NautilusCode/program_list.py:104
+msgid "MPS"
+msgstr ""
+
+#: NautilusCode/program_list.py:107
 msgid "PhpStorm"
 msgstr ""
 
-#: NautilusCode/program_list.py:108
+#: NautilusCode/program_list.py:111
 msgid "PhpStorm (EAP)"
 msgstr ""
 
-#: NautilusCode/program_list.py:114
+#: NautilusCode/program_list.py:117
 msgid "PyCharm"
 msgstr ""
 
-#: NautilusCode/program_list.py:117
+#: NautilusCode/program_list.py:120
 msgid "PyCharm (EAP)"
 msgstr ""
 
-#: NautilusCode/program_list.py:120
+#: NautilusCode/program_list.py:123
 msgid "PyCharm Professional"
 msgstr ""
 
-#: NautilusCode/program_list.py:123
+#: NautilusCode/program_list.py:126
 msgid "PyCharm Community"
 msgstr ""
 
-#: NautilusCode/program_list.py:126
+#: NautilusCode/program_list.py:129
 msgid "Rider"
 msgstr ""
 
-#: NautilusCode/program_list.py:130
+#: NautilusCode/program_list.py:133
 msgid "RubyMine"
 msgstr ""
 
-#: NautilusCode/program_list.py:134
+#: NautilusCode/program_list.py:137
 msgid "RubyMine (EAP)"
 msgstr ""
 
-#: NautilusCode/program_list.py:137
+#: NautilusCode/program_list.py:140
 msgid "WebStorm"
 msgstr ""
 
-#: NautilusCode/program_list.py:141
+#: NautilusCode/program_list.py:144
 msgid "WebStorm (EAP)"
 msgstr ""
 
-#: NautilusCode/program_list.py:144
+#: NautilusCode/program_list.py:147
 msgid "Zed"
 msgstr ""
 
-#: NautilusCode/program_list.py:148
+#: NautilusCode/program_list.py:151
 msgid "Zed (Preview)"
 msgstr ""

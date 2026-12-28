@@ -45,6 +45,7 @@ ninja uninstall -C build
 - GoLand
 - IntelliJ
 - MPS
+- OpenIDEA
 - PhpStorm
 - PyCharm
 - Rider
