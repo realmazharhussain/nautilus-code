@@ -1,5 +1,5 @@
 project('nautilus-code',
-  version: '0.6.alpha',
+  version: '0.6',
   default_options: [
     'prefix=~/.local',
   ]
